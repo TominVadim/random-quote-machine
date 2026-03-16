@@ -26,5 +26,7 @@ npm start
 ## Деплой
 https://dainty-hummingbird-d3fe9c.netlify.app/
 
+## Демонстрация
+[demo.mp4](demo.mp4)
 ## Автор
 Томин Вадим Сергеевич, 03-23.ИСИП.ОД.11
